@@ -1,7 +1,3 @@
-#summary Serializations of OpenHandle
-
-== OpenHandle Serializations ==
-
 The OpenHandle service currently serializes Handle records as:
 
  * [OpenHandleSerializationRdf RDF/XML]
