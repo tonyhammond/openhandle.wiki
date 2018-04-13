@@ -1,12 +1,7 @@
-#summary C# code examples for OpenHandle
-
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle C# Code Examples ==
-
 This page shows a C# example.
 
 Here's the code for the C# handle client (see file "[http://nurture.nature.com/tony/openhandle/code/csharp/Program.cs Program.cs]"):
-{{{
+```
 % cat Program.cs
 using System;
 using System.Linq;
@@ -57,4 +52,4 @@ namespace HandleClient
         }
     }
 }
-}}}
+```
