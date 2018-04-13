@@ -46,10 +46,11 @@ Such a JSON request could look like the following skeleton (here using the JSON 
         }
     ]
 }
-}}}
+```
+
 A similar format could be used for selective resolution:
 
-{{{
+```
 {
     "resolve" : {
         "handle" : "hdl:10100/tony" ,
