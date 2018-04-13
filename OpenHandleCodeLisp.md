@@ -1,8 +1,8 @@
-** OpenHandle Lisp Code Examples
+## OpenHandle Lisp Code Examples
 
-This page shows an Elisp (Emacs Lisp) example. This makes use of the 'json' library available at [http://edward.oconnor.cx/elisp/json.el json.el].
+This page shows an Elisp (Emacs Lisp) example. This makes use of the 'json' library available at [http://edward.oconnor.cx/elisp/json.el json.el]().
 
-Here's how Emacs (using the 'openhandle' library contained in file "[http://nurture.nature.com/tony/openhandle/code/lisp/openhandle.el openhandle.el]") can grab a handle data record:
+Here's how Emacs (using the 'openhandle' library contained in file "[http://nurture.nature.com/tony/openhandle/code/lisp/openhandle.el openhandle.el]()") can grab a handle data record:
 
 ```
 % emacs -l json.el -l openhandle.el -f openhandle-get-handle
@@ -10,7 +10,7 @@ Here's how Emacs (using the 'openhandle' library contained in file "[http://nurt
 
 prompts for a handle ('10100/nature', say) which gives us:
 
-http://nurture.nature.com/tony/imx/openhandle_lisp.jpg
+![openhandle_lisp.jpg](http://nurture.nature.com/tony/imx/openhandle_lisp.jpg)
 
 Here's the code for the OpenHandle package:
 ```
