@@ -10,7 +10,7 @@
     - [Specification](../wiki/Handle+Specification)
     - [URI Scheme](../wiki/Handle+URI+Scheme)
   - [OpenHandle](../wiki/OpenHandle)
-    - [Code Examples](../wiki/OpenHandleCodeExamples)
+    - [Code Examples](../wiki/OpenHandle+Code+Examples)
       - [AppleScript](../wiki/OpenHandleCodeAppleScript)
       - [CSharp](../wiki/OpenHandleCodeCSharp)
       - [Erlang](../wiki/OpenHandleCodeErlang)
