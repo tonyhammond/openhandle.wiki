@@ -1,6 +1,4 @@
-#summary Specification for Handle
-
-== Handle Specification ==
+## Handle Specification
 
 There are two sources for the Handle specs: 
 
@@ -9,6 +7,7 @@ There are two sources for the Handle specs:
 
 The RFC is authoritative but has slipped somewhat with respect to the HANDLE.NET 6.2 Java codebase. The table below attempts to capture some of the disparity between the RFC and the codebase.
 
+```
 || *RFC Section* || *Leave* || *Remove* || *Add* || *Reference* || *Comment* ||
 || [http://www.apps.ietf.org/rfc/rfc3651.html#sec-3.1 Sect. 3.1], p. 7 || `PUBLIC_EXECUTE` || - || - || [http://www.handle.net/mail-archive/handle-info/msg00237.html SS (260)] || *Not* implemented - Feature placeholder for web services/grid type apps||
 || [http://www.apps.ietf.org/rfc/rfc3651.html#sec-3.1 Sect. 3.1], p. 7 || `ADMIN_EXECUTE` || - || - || [http://www.handle.net/mail-archive/handle-info/msg00237.html SS (260)] || *Not* implemented - Feature placeholder for web services/grid type apps ||
@@ -25,3 +24,4 @@ The RFC is authoritative but has slipped somewhat with respect to the HANDLE.NET
 || [http://www.apps.ietf.org/rfc/rfc3651.html#sec-3.2 Sect. 3.2] || - || (`HS_DSAPUBKEY`) || -  || [http://www.handle.net/mail-archive/handle-info/msg00259.html SR (259)] || Implemented as 'STD_TYPE' in codebase - *to be removed*; *Not* registered in type registry ||
 || [http://www.apps.ietf.org/rfc/rfc3651.html#sec-3.2 Sect. 3.2] || - || - || `HS_NAMESPACE` || [http://www.handle.net/mail-archive/handle-info/msg00259.html SR (259)] || *Not* implemented as 'STD_TYPE' in codebase; Registered in type registry ||
 || [http://www.apps.ietf.org/rfc/rfc3651.html#sec-2 Sect. 2], p. 4 || - || - || URI Spec. || [http://www.handle.net/mail-archive/handle-info/msg00244.html TH (244)] || Add subsection to Sect. 2 detailing URI scheme ||
+```
