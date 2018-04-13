@@ -1,5 +1,3 @@
-## OpenHandle Lisp Code Examples
-
 This page shows an Elisp (Emacs Lisp) example. This makes use of the 'json' library available at [http://edward.oconnor.cx/elisp/json.el json.el]().
 
 Here's how Emacs (using the 'openhandle' library contained in file "[http://nurture.nature.com/tony/openhandle/code/lisp/openhandle.el openhandle.el]()") can grab a handle data record:
