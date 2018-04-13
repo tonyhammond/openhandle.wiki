@@ -1,11 +1,6 @@
-#summary AppleScript code examples for OpenHandle
-
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle Apple**Script Code Examples ==
-
 Here's how a native Apple**Script program (contained in file "`handler.scpt`") can grab a handle data record:
 
-{{{
+```
 % cat handler.scpt
 (*
     AppleScript to get OpenHandle Result
@@ -42,20 +37,20 @@ on getHandle(handle)
     end tell
 	
 end getHandle
-}}}
+```
 
 And this can be run (with optional Handle argument) as
-{{{
+```
 % osascript handler.scpt [handle]
-}}}
+```
 which gives:
 
 http://nurture.nature.com/tony/imx/openhandle_textedit_scpt.jpg 
 
 Alternatively it can be run interactively by opening from the Finder (or from within the Script Editor itself) or by launching from the command line as:
-{{{
+```
 % open handler.scpt
-}}}
+```
 
 http://nurture.nature.com/tony/imx/openhandle_scpt.jpg 
 
@@ -65,11 +60,11 @@ Note that as no JSON parsers seem to be available for Apple**Script one can choo
 
 In fact, a simple Perl filter such as 
 
-{{{
+```
 property filter : " | perl -ne 'chomp; s/\"(\\w+)\"(\\s+:)/$1$2/; s/\\[/{/g; s/\\]/}/g;  print;'"
 ...
 set json to do shell script "curl " & quoted form of the_url & filter
-}}}
+```
 
 does the job sufficiently. JSON is more or less the same as Apple**Script record format the main differences being:
 
@@ -83,7 +78,7 @@ But there is a real problem in coercing an Apple**Script string to record format
 
 One possible workaround could be to use the script to write out a new script and execute that. For example, if the `getHandle` handler is replaced by
 
-{{{
+```
 on getHandle(handle)
 	
     set the_url to openhandle & "?id=" & handle & "&format=json"
@@ -140,7 +135,7 @@ on getHandle(handle)
 	end tell
 	
 end getHandle
-}}}
+```
 
 This results in the following:
 
