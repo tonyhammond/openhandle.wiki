@@ -1,10 +1,8 @@
-#summary Text-based API for Handle admin
-
-== Text API ==
+## Text API
 
 Section 4 of the Handle Technical Manual describes a batch-oriented command-line interface to admin Handle. This can be summarized as below, where the recognized command-line keywords are followed by a usage template, with '`LINE`' being a blank line, and the '`+`' character symbolizing that the argument can be repeated on its own new line):
 
-{{{
+```
 CREATE
   CREATE handle
   value+
@@ -49,4 +47,4 @@ SESSIONSETUP
   OPTIONS:<encrypt><authenticate><fallback on challenge response>
   TIMEOUT:time_out_in_hours
   LINE
-}}}
+```
