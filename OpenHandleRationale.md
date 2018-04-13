@@ -1,7 +1,3 @@
-#summary Rationale for OpenHandle
-
-== OpenHandle Rationale ==
-
 Running a handle client natively usually means writing Java code which communicates with a handle server over port 2641 inbound/outbound traffic which inevitably leads to firewall issues within many organizations. (There is also a C library - but the Java code is the reference implementation.)
 
 Alternately a handle server can be reached through a web service over an HTTP port:
@@ -22,18 +18,18 @@ To open up handle means the ability to interact with a handle server using stand
    ** "structured" format
    ** "complete" record
 
-== Standard Port ==
+## Standard Port
 
-As HTTP-based network endpoint returning markup body simple to request and consume from any language (e.g. Perl, Python, Ruby, Java, C?C++, .NET, etc.).
+As HTTP-based network endpoint returning markup body simple to request and consume from any language (e.g. Perl, Python, Ruby, Java, C/C++, .NET, etc.).
 
 
-== Standard Object ==
+## Standard Object
 
   * As RDF/XML or RDF/N3 can be consumed as an RDF datasource (mozilla) or merged with other RDF datasources
 
   * As JSON very amenable to Web 2.0 type apps
 
-== Structured Format ==
+## Structured Format
 
 Having a structured format means more control facilitating new services.
 
