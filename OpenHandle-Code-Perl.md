@@ -1,11 +1,6 @@
-#summary Perl code examples for OpenHandle
-
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle Perl Code Examples ==
-
 Here's how a native Perl program (contained in file "[http://nurture.nature.com/tony/openhandle/code/perl/handler.pl handler.pl]") can grab a handle data record:
 
-{{{
+```
 % cat handler.pl
 #!/usr/bin/env perl
 
@@ -40,10 +35,10 @@ for $value (@values) {
 print $s;
 
 __END__
-}}}
+```
 
 This can be run as:
-{{{
+```
 % perl handler.pl 10100/nature
 The handle <hdl:10100/nature> has 2 values:
 
@@ -64,10 +59,10 @@ value #2:
   ttl = 24 hours
   timestamp = Wed Feb 28 15:37:06 GMT 2007
   reference = [ARRAY]
-}}}
+```
 
 Here's the same thing (contained in file "[http://nurture.nature.com/tony/openhandle/code/perl/handler1.pl handler1.pl]") which this time merely dumps the parsed JSON string.
-{{{
+```
 % cat handler1.pl
 #!/usr/bin/env perl
 
@@ -83,11 +78,11 @@ $h = from_json($json);
 print Dumper($h);
 
 __END__
-}}}
+```
 
 
 And here's the dump:
-{{{
+```
 % perl handler1.pl 10.1038/nature05932
 $VAR1 = {
           'handle' => 'hdl:10100/nature',
@@ -116,4 +111,4 @@ $VAR1 = {
                               }
                             ]
         };
-}}}
+```
