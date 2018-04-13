@@ -3,7 +3,7 @@
   - [Handle](../wiki/)
     - [Admin API (JSON)](../wiki/HandleAdminApiJson)
     - [Admin API (Text)](../wiki/HandleAdminApiText)
-    - [Data Model](../wiki/HandleDataModel)
+    - [Data Model](../wiki/Handle+Data+Model)
     - [Gallery Page](../wiki/HandleGalleryPage)
     - [RDF Datasource](../wiki/HandleRdfDatasource)
     - [Schema](../wiki/HandleSchema)
