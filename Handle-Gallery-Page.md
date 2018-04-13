@@ -1,7 +1,6 @@
-#summary Gallery of handles shown in various serializations
+## Handle Gallery
 
-== Handle Gallery ==
-
+```
 || *Handle* || *Vals* || *RDF/XML* || *RDF/N3* || *JSON* || *Description* || *Comment* - *Handle Value Types* ||
 || 0.NA/0 || 3 || [http://nascent.nature.com/openhandle/handle?id=0.NA/0&format=rdf&mimetype=application/xml RDF/XML] || [http://nascent.nature.com/openhandle/handle?id=0.NA/0&format=n3&mimetype=text/plain RDF/N3] || [http://nascent.nature.com/openhandle/handle?id=0.NA/0&format=json&mimetype=text/plain JSON] || Naming authority "0"- System || System handle - *HS_SERV*, *HS_ADMIN*, *EMAIL*  ||
 || 0.NA/10101 || 6 || [http://nascent.nature.com/openhandle/handle?id=0.NA/10101&format=rdf&mimetype=application/xml RDF/XML] || [http://nascent.nature.com/openhandle/handle?id=0.NA/10101&format=n3&mimetype=text/plain RDF/N3] || [http://nascent.nature.com/openhandle/handle?id=0.NA/10101&format=json&mimetype=text/plain JSON] || Naming authority "10101"- Nature || System handle - *HS_ADMIN* (x2), *HS_PUBKEY*, *HS_SITE*, *HS_VLIST*, *EMAIL* ||
@@ -19,3 +18,4 @@
 || 10.2277/0521853575 || 25 || [http://nascent.nature.com/openhandle/handle?id=10.2277/0521853575&format=rdf&mimetype=application/xml RDF/XML] || [http://nascent.nature.com/openhandle/handle?id=10.2277/0521853575&format=n3&mimetype=text/plain RDF/N3] || [http://nascent.nature.com/openhandle/handle?id=10.2277/0521853575&format=json&mimetype=text/plain JSON] || DOI (Multiple Resolution) - "Odysseus Unbound", CUP (Book) || User handle - *URL*, *DC.TITLE*, *MULTIRES* (x19), *MULTIRES_MAP*, *HS_ADMIN* (x2), *EMAIL* ||
 || 1721.1/29448 || 1 || [http://nascent.nature.com/openhandle/handle?id=1721.1/29448&format=rdf&mimetype=application/xml RDF/XML] || [http://nascent.nature.com/openhandle/handle?id=1721.1/29448&format=n3&mimetype=text/plain RDF/N3] || [http://nascent.nature.com/openhandle/handle?id=1721.1/29448&format=json&mimetype=text/plain JSON] || DLib - Thesis (Ph.D.), MIT, 2004 || User handle - *URL* ||
 || 10000.2/m.donoghue || 39 || [http://nascent.nature.com/openhandle/handle?id=10000.2/m.donoghue&format=rdf&mimetype=application/xml RDF/XML] || [http://nascent.nature.com/openhandle/handle?id=10000.2/m.donoghue&format=n3&mimetype=text/plain RDF/N3] || [http://nascent.nature.com/openhandle/handle?id=10000.2/m.donoghue&format=json&mimetype=text/plain JSON] || User handle - Mark Donoghue || User handle -  *DC.DESCRIPTION*, *DC.TITLE*, *DC.creator*, *DC.date*, *DC.identifier*, *DC.language*, *DC.publisher*, *DC.subject*, *DC.type*, *EMAIL*, *FOAF.homepage*, *FOAF.knows* (x4), *FOAF.mbox*, *FOAF.mbox_sha1sum*, *FOAF.name*, *FOAF.seeAlso*, *FOAF.workplaceHomepage*, *HS_ADMIN* (x2), *MENOW.reading* (x2), *MULTIRES* (x6), *MULTIRES_MAP*, *OPENID.DELEGATE*, *OPENID.SERVER*, *OPENID.XRDS*, *PROFILE* (x4), *URL* ||
+```
