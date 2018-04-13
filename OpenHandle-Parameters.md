@@ -1,12 +1,10 @@
-#summary Querystring parameters for OpenHandle service
-
-== Service ==
+## Service
 
 The project test service is sited at
 
   * [http://nascent.nature.com/openhandle/handle? http://nascent.nature.com/openhandle/handle?]
 
-== Parameters ==
+## Parameters
 
 Recognized parameters are:
 
@@ -18,7 +16,7 @@ Recognized parameters are:
   * `compact` = `true` | `false`
   * `include` = `datatypes` (*not* implemented yet)
 
-== Examples ==
+## Examples
 
   * [http://nascent.nature.com/openhandle/handle?id=10.1000/1 ?id=10.1000/1]
 
