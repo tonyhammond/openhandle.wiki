@@ -1,10 +1,6 @@
-#summary RDF/N3 serialization for Handle
-
-== RDF/N3 ==
-
 The [http://www.w3.org/TeamSubmission/n3/ RDF/N3] serialization essentially looks like the following:
 
-{{{
+```
 <info:hdl/10.1000/1> a :Handle ;
     :handleValues  (
         [
@@ -26,4 +22,4 @@ The [http://www.w3.org/TeamSubmission/n3/ RDF/N3] serialization essentially look
             ]
         ]
     ) .
-}}}
+```
