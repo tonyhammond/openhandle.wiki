@@ -1,6 +1,4 @@
-#summary Compact forms for OpenHandle
-
-== OpenHandle Compact Forms ==
+## OpenHandle Compact Forms
 
 (This is a very rough draft.)
 
@@ -25,47 +23,47 @@ Handle data predefined types
   ** perms
 
 
-=== Permission ===
+## Permission
 
-{{{
+```
       "permission" : {
         "adminRead" : "true" ,
         "adminWrite" : "true" ,
         "publicRead" : "true" ,	
         "publicWrite" : "false"
       } ,
-}}}
+```
 
-{{{ 
+```
       "permission" : "1110" ,
-}}}
+```
 
-=== TTL ===
+## TTL
 
-{{{
+```
 	"ttl" : {
 		"ttlType" : "0" ,
 		"ttlValue" : "86400" ,
 	}
-}}}
+```
 
-{{{
+```
 	"ttl" : "+86400" 
-}}}
+```
 
-=== Timestamp ===
+## Timestamp
 
-{{{
+```
       "timestamp" : "20080310T05:56:00.123Z" , 
-}}}
+```
 
-{{{
+```
       "timestamp" : "20080310T05:56:00.123Z" , 
-}}}
+```
 
-=== Reference ===
+## Reference
 
-{{{
+```
     "reference" : {
         "referenceCount" : "2" ,
         "referenceList" : [
@@ -79,11 +77,11 @@ Handle data predefined types
             }
         ]
     }
-}}}
+```
 
-{{{
+```
     "reference" : [
         "hdl:1234/567?index=200" ,
         "hdl:1234/567?index=201" 
     ]
-}}}
+```
