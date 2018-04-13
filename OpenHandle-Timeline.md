@@ -1,6 +1,3 @@
-#summary Timeline for OpenHandle
-== Open**Handle Timeline ==
-
 Timelines:
 
   * [http://www.handle.net/mail-archive/handle-dev/msg00052.html Original Version] - Mar 26, '03
