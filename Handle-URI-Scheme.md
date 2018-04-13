@@ -1,6 +1,4 @@
-#summary URI scheme for Handle
-
-== URI Scheme ==
+## URI Scheme
 
 Currently handle is registered as an [http://info-uri.info/ info] URI namespace (see the [http://info-uri.info/registry/OAIHandler?verb=GetRecord&metadataPrefix=reg&identifier=info:hdl/ handle namespace] registration) which means a handle can be cited in URI form as e.g.
 
@@ -23,15 +21,15 @@ Four recent (Feb. '08) posts to the handle-info mailing list are germane:
 
 The first cut ABNF from message #3 is reproduced below. In light of message #4, this might be modified to allow for differentiation between naming and resolution in dealing with naming authority. That is, one might see something more like:
 
-{{{
+```
   hdl:1234/567
 
   hdl://190.12.34.56/1234/567
-}}}
+```
 
 the first form being the handle as name, and the second the handle presented to a specific handle server for resolution.
 
-{{{
+```
        ;; ABNF for a Handle string
 
        handle             = naming-authority "/" local-name
@@ -78,10 +76,10 @@ the first form being the handle as name, and the second the handle presented to 
                              ; which must be %-encoded
 
        u-unreserved       = ALPHA / DIGIT / "-" / "_" / "~"
-}}}
+```
 
 Crib sheet:
-{{{
+```
 
      00 nul   01 soh   02 stx   03 etx   04 eot   05 enq   06 ack   07 bel
      08 bs    09 ht    0a nl    0b vt    0c np    0d cr    0e so    0f si
@@ -117,4 +115,4 @@ Crib sheet:
 
    sub-delims    = "!" / "$" / "&" / "'" / "(" / ")"
                  / "*" / "+" / "," / ";" / "="
-}}}
+```
