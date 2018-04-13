@@ -1,10 +1,6 @@
-#summary Java code examples for OpenHandle
+Here's how a native Java program (contained in file "[OpenHandle.java](http://nurture.nature.com/tony/openhandle/code/java/OpenHandle.java)") can grab a handle data record (using the [JSON Reader](http://www.stringtree.org/stringtree-json.html) from stringtree.org):
 
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle Java Code Examples ==
-
-Here's how a native Java program (contained in file "[http://nurture.nature.com/tony/openhandle/code/java/OpenHandle.java OpenHandle.java]") can grab a handle data record (using the [http://www.stringtree.org/stringtree-json.html JSON Reader] from stringtree.org):
-{{{
+```
 % cat OpenHandle.java
 import java.net.*;
 import java.io.*;
@@ -48,16 +44,16 @@ public class OpenHandle {
     System.out.println(reader.read(json));
   }
 }
-}}}
+```
 
 Compiling this 
-{{{
+```
 % javac OpenHandle.java
-}}}
+```
 and running gives the following:
-{{{
+```
 % java OpenHandle 10100/nature
 {handle=hdl:10100/nature, handleValues=[{index=100, ttl=+86400, type=HS_ADMIN, data={adminRef=hdl:10100/nature?index=100, adminPermission=111111111111},
 permission=1110, timestamp=Wed Feb 28 15:37:06 GMT 2007, reference=[]}, {index=1, ttl=+86400, type=URL, data=http://www.nature.com/, permission=1110,
 timestamp=Wed Feb 28 15:37:06 GMT 2007, reference=[]}], comment=OpenHandle (JSON) - see http://openhandle.googlecode.com/}
-}}}
+```
