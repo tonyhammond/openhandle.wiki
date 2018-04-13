@@ -1,10 +1,6 @@
-#summary JSON serialization for Handle
-
-== JSON ==
-
 The [http://json.org/ JSON] serialization essentially looks like the following:
 
-{{{
+```
 {
     "handle" : "info:hdl/10100/nature" ,
     "handleValues" : [
@@ -25,4 +21,4 @@ The [http://json.org/ JSON] serialization essentially looks like the following:
         }
     ]          
 }
-}}}
+```
