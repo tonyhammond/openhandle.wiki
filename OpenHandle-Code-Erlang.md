@@ -1,21 +1,16 @@
-#summary Erlang code examples for OpenHandle
-
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle Erlang Code Examples ==
-
 This page shows an Erlang example. This makes use of the 'json.erl' module available here: [http://www.erlang-projects.org/Members/mremond/code/ejson/block_11381005072852/file ejson-1.tgz].
 
 Here's how Erlang (using the 'openhandle' module contained in file "[http://nurture.nature.com/tony/openhandle/code/erlang/openhandle.erl openhandle.erl]") can grab a handle data record:
 
-{{{
+```
 % erl openhandle.erl
-}}}
+```
 
 opens and compiles the Erlang module, and one can then enter "`openhandle:get_handle("10100/nature")`" at the prompt as
 
-{{{
+```
 1> openhandle:get_handle("10100/nature").
-}}}
+```
 
 which gives us:
 
@@ -25,7 +20,7 @@ If the Erlang interpreter is opened without the module one will need to compile 
 
 
 Here's the code for the OpenHandle module:
-{{{
+```
 % cat openhandle.erl
 %%% Example OpenHandle client
 %%
@@ -84,4 +79,4 @@ format_item(Level, {Name, Value}) ->
 
 get_prefix_str(Level) ->
     string:chars(32, 2 * Level).
-}}}
+```
