@@ -1,6 +1,3 @@
-#summary To-do list for OpenHandle
-
-== To-Do List =
 
 What should the OpenHandle project be aiming to do? Here's the beginnings of a roadmap for OpenHandle.
 
