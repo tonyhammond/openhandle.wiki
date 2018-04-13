@@ -1,12 +1,10 @@
-#summary JSON-based API for Handle admin
-
-== JSON API ==
+## JSON API
 
 A simple text-based API for Handle admin could be JSON, whereby a JSON admin object is sent to a server and a JSON response received. The inspiration for this work comes from [http://freebase.com Freebase] and its associated [http://freebase.com/view/9202a8c04000641f800000000544e13e Metaweb Query Language] which allows for a JSON query/result exchange.
 
 Such a JSON request could look like the following skeleton (here using the JSON compact syntax) which would be used to create a Handle using secret key authentication:
 
-{{{
+```
 {
     "admin" : [
         {
@@ -80,11 +78,11 @@ A similar format could be used for selective resolution:
         ] 
     }
 }
-}}}
+```
 
 Some noodling code follows:
 
-{{{
+```
 #!/usr/bin/env ruby
 
 require 'rubygems'
@@ -324,4 +322,4 @@ $compact = true
 puts f1.to_json
 puts f1.to_hcl
 
-}}}
+```
