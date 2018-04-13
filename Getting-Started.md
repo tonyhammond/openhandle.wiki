@@ -1,15 +1,12 @@
-#summary Information on downloading, compiling, packaging and using the Openhandle code.
-
-= Introduction =
+## Introduction
 
 This page contains information about how to obtain the Openhandle source code and how to use it once you have obtained it.
 
-
-= Checking out the source =
+## Checking out the source
 
 The latest version of the Openhandle source is kept in the googlecode subversion repository for this project. Details on how to check it out are provided on [http://code.google.com/p/openhandle/source/checkout the source page].
 
-= Compiling the source =
+## Compiling the source
 
 Openhandle has a critical dependency on version 6 of the [http://handle.net/client_download.html Handle client for Java] which is not distributed with Openhandle. Additionally, Openhandle itself uses [http://maven.apache.org/ Maven] to manage build and packaging. Therefore, to build Openhandle, you need to complete the following steps:
 
