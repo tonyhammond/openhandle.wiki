@@ -1,5 +1,5 @@
 [Home](../wiki)
-  - [Getting Started](../wiki/GettingStarted)
+  - [Getting Started](../wiki/Getting+Started)
   - [Handle](../wiki/)
     - [Admin API (JSON)](../wiki/Handle+Admin+API+(JSON))
     - [Admin API (Text)](../wiki/Handle+Admin+API+(Text))
