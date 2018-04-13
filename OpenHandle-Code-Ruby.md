@@ -1,13 +1,8 @@
-#summary Ruby code examples for OpenHandle
-
-[OpenHandleCodeExamples Code Examples]
-== OpenHandle Ruby Code Examples ==
-
 It is expected that there could be an OpenHandle Ruby library but in the meantime OpenHandle can be accessed straightforwardly from native Ruby code.
 
 Here's how a native Ruby program (contained in file "[http://nurture.nature.com/tony/openhandle/code/ruby/handler.rb handler.rb]") can grab a handle data record:
 
-{{{
+```
 % cat handler.rb
 #!/usr/bin/env ruby
 
@@ -50,10 +45,10 @@ puts s
 
 __END__
 
-}}}
+```
 
 This can be run as:
-{{{
+```
 % ruby handler.rb 10100/nature
 The handle <hdl:10100/nature> has 2 values:
 
@@ -74,10 +69,10 @@ value #2:
   ttl = 24 hours
   timestamp = Wed Feb 28 15:37:06 GMT 2007
   reference = [Array]
-}}}
+```
 
 Or, alternatively, selecting only certain fields:
-{{{
+```
 % ruby handler.rb 10.2277/0521853575 | grep data 
   data = http://prp.contentdirections.com/mr/cupress.jsp/doi=10.2277/0521853575
   data = Odysseus Unbound
@@ -104,10 +99,10 @@ Or, alternatively, selecting only certain fields:
   data = [Hash]
   data = [Hash]
   data = hdladmin@contentdirections.com
-}}}
+```
 
 Here's the same thing (contained in file "[http://nurture.nature.com/tony/openhandle/code/ruby/handler1.rb handler1.rb]") which this time merely dumps the parsed JSON string.
-{{{
+```
 % cat handler1.rb
 #!/usr/bin/env ruby
 
@@ -125,10 +120,9 @@ h = JSON.parse(json)
 p h
 
 __END__
-}}}
-
+```
 And this gives:
-{{{
+```
 % ruby handler1.rb 10100/nature
 {"handle"=>"hdl:10100/nature", "comment"=>"OpenHandle (JSON) - see
 http://openhandle.googlecode.com/", "handleValues"=>[{"reference"=>[], "timestamp"=>"Wed
@@ -137,10 +131,10 @@ Feb 28 15:37:06 GMT 2007", "ttl"=>"+86400", "permission"=>"1110", "type"=>"HS_AD
 "adminRef"=>"hdl:10100/nature?index=100"}}, {"reference"=>[], "timestamp"=>"Wed Feb 28
 15:37:06 GMT 2007", "ttl"=>"+86400", "permission"=>"1110", "type"=>"URL", "index"=>"1",
 "data"=>"http://www.nature.com/"}]}
-}}}
+```
 
 A fuller version of the handler (contained in file "[http://nurture.nature.com/tony/openhandle/code/ruby/handler2.rb handler2.rb]") with support for querystrings is here:
-{{{
+```
 % cat handler2.rb
 #!/usr/bin/env ruby
 
@@ -248,10 +242,10 @@ __END__
         }
     ]
 }
-}}}
+```
 
 And this can be invoked as
-{{{
+```
 % handler.rb '10100/10.1038/nature06264?type=xmp'
 The handle <hdl:10100/10.1038/nature06264?type=xmp> has 1 values (of 3):
 
@@ -263,4 +257,4 @@ value #2:
   ttl = 24 hours
   timestamp = Sun Mar 09 16:49:52 GMT 2008
   reference = [Array]
-}}}
+```
